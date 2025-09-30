@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "484287112051",
+    "firebase_url": "https://sumo-415bf-default-rtdb.firebaseio.com",
+    "project_id": "sumo-415bf",
+    "storage_bucket": "sumo-415bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:484287112051:android:fa37d78bf28bb90e655b06",
+        "android_client_info": {
+          "package_name": "com.whatsappclone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAq54YXm_abaRSO9HWmcu6tCWwIIXVuZz4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

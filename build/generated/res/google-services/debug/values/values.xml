@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firebase_database_url" translatable="false">https://sumo-415bf-default-rtdb.firebaseio.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">484287112051</string>
+    <string name="google_api_key" translatable="false">AIzaSyAq54YXm_abaRSO9HWmcu6tCWwIIXVuZz4</string>
+    <string name="google_app_id" translatable="false">1:484287112051:android:fa37d78bf28bb90e655b06</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAq54YXm_abaRSO9HWmcu6tCWwIIXVuZz4</string>
+    <string name="google_storage_bucket" translatable="false">sumo-415bf.firebasestorage.app</string>
+    <string name="project_id" translatable="false">sumo-415bf</string>
+</resources>

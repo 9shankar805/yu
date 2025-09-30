@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.whatsappclone.app-mergeReleaseResources-38:/layout/item_status.xml",
+        "source": "com.whatsappclone.app-main-40:/layout/item_status.xml"
+    },
+    {
+        "merged": "com.whatsappclone.app-mergeReleaseResources-38:/layout/item_message_sent.xml",
+        "source": "com.whatsappclone.app-main-40:/layout/item_message_sent.xml"
+    },
+    {
+        "merged": "com.whatsappclone.app-mergeReleaseResources-38:/layout/activity_auth.xml",
+        "source": "com.whatsappclone.app-main-40:/layout/activity_auth.xml"
+    },
+    {
+        "merged": "com.whatsappclone.app-mergeReleaseResources-38:/layout/activity_status.xml",
+        "source": "com.whatsappclone.app-main-40:/layout/activity_status.xml"
+    },
+    {
+        "merged": "com.whatsappclone.app-mergeReleaseResources-38:/layout/activity_profile.xml",
+        "source": "com.whatsappclone.app-main-40:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.whatsappclone.app-mergeReleaseResources-38:/layout/activity_main.xml",
+        "source": "com.whatsappclone.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.whatsappclone.app-mergeReleaseResources-38:/layout/item_message_received.xml",
+        "source": "com.whatsappclone.app-main-40:/layout/item_message_received.xml"
+    },
+    {
+        "merged": "com.whatsappclone.app-mergeReleaseResources-38:/layout/item_chat.xml",
+        "source": "com.whatsappclone.app-main-40:/layout/item_chat.xml"
+    },
+    {
+        "merged": "com.whatsappclone.app-mergeReleaseResources-38:/layout/activity_chat_detail.xml",
+        "source": "com.whatsappclone.app-main-40:/layout/activity_chat_detail.xml"
+    },
+    {
+        "merged": "com.whatsappclone.app-mergeReleaseResources-38:/layout/activity_settings.xml",
+        "source": "com.whatsappclone.app-main-40:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.whatsappclone.app-mergeReleaseResources-38:/layout/activity_call.xml",
+        "source": "com.whatsappclone.app-main-40:/layout/activity_call.xml"
+    }
+]

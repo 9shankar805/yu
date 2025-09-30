@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-mergeDebugResources-38:\\layout\\fragment_services.xml",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\fragment_services.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-mergeDebugResources-38:\\layout\\item_chat.xml",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\item_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-mergeDebugResources-38:\\layout\\item_date.xml",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\item_date.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-mergeDebugResources-38:\\layout\\activity_settings.xml",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-mergeDebugResources-38:\\layout\\activity_date_saver.xml",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\activity_date_saver.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-mergeDebugResources-38:\\layout\\activity_profile.xml",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-mergeDebugResources-38:\\layout\\item_message_received.xml",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\item_message_received.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-mergeDebugResources-38:\\layout\\item_status.xml",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\item_status.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-mergeDebugResources-38:\\layout\\activity_memory_keeper.xml",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\activity_memory_keeper.xml"
+    },
+    {
+        "merged": "com.whatsappclone.app-mergeDebugResources-38:/layout/item_date.xml",
+        "source": "com.whatsappclone.app-main-41:/layout/item_date.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-mergeDebugResources-38:\\layout\\item_memory.xml",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\item_memory.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-mergeDebugResources-38:\\layout\\activity_status.xml",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\activity_status.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-mergeDebugResources-38:\\layout\\fragment_chats.xml",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\fragment_chats.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-mergeDebugResources-38:\\layout\\activity_chat_detail.xml",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\activity_chat_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-mergeDebugResources-38:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-mergeDebugResources-38:\\layout\\activity_call.xml",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\activity_call.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-mergeDebugResources-38:\\layout\\item_message_sent.xml",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\item_message_sent.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-mergeDebugResources-38:\\layout\\activity_auth.xml",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\activity_auth.xml"
+    }
+]

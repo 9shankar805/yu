@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="whatsapp_green">#075E54</color>
+    <color name="whatsapp_light_green">#25D366</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="chat_background">#ECE5DD</color>
+    <color name="message_sent">#DCF8C6</color>
+    <color name="message_received">#FFFFFF</color>
+    <color name="call_background">#075E54</color>
+    <color name="call_button">#25D366</color>
+    <color name="end_call_button">#FF5722</color>
+    <color name="call_text_secondary">#FFFFFF</color>
+    <color name="message_time_sent">#4CAF50</color>
+    <color name="background_primary">#FFFFFF</color>
+    <color name="background_secondary">#F5F5F5</color>
+    <color name="icon_tint">#FFFFFF</color>
+</resources>

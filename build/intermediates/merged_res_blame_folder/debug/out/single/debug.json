@@ -1,0 +1,258 @@
+[
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\layout_activity_memory_keeper.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\activity_memory_keeper.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_help.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_help.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_unread_count_background.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\unread_count_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_attach.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_attach.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\layout_item_status.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\item_status.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_notes.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_notes.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\menu_bottom_navigation.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\menu\\bottom_navigation.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\layout_item_chat.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\item_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\layout_activity_date_saver.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\activity_date_saver.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\layout_item_message_sent.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\item_message_sent.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_videocam.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_videocam.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_memory.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_memory.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\layout_fragment_chats.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\fragment_chats.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_volume_up.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_volume_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_service_item_background.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\service_item_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_calendar.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_calendar.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_qr_code.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_qr_code.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_camera.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_message_input_background.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\message_input_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_call_button_background.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\call_button_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\layout_activity_settings.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\layout_item_memory.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\item_memory.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_mic.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_mic.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\layout_item_date.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\item_date.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\layout_activity_auth.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\activity_auth.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_edit.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_edit.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_videocam_off.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_videocam_off.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_person.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_call.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_call.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_message_sent_background.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\message_sent_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\layout_activity_chat_detail.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\activity_chat_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_chat.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_key.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_key.xml"
+    },
+    {
+        "merged": "com.whatsappclone.app-merged_res-39:/layout_item_date.xml.flat",
+        "source": "com.whatsappclone.app-main-41:/layout/item_date.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_message_received_background.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\message_received_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\layout_fragment_services.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\fragment_services.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_services.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_services.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\layout_activity_profile.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\layout_activity_status.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\activity_status.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_mic_off.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_mic_off.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_whatsapp_logo.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_whatsapp_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_group.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_group.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_status_ring.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\status_ring.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_weather.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_weather.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\layout_item_message_received.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\item_message_received.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_calculator.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_calculator.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_status.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_status.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_call_end.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_call_end.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_notifications.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_notifications.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_send.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_send.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_end_call_button_background.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\end_call_button_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_send_button_background.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\send_button_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_check_double.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_check_double.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\layout_activity_call.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\layout\\activity_call.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_storage.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_storage.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_ic_check.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\ic_check.xml"
+    },
+    {
+        "merged": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-merged_res-39:\\drawable_profile_circle_background.xml.flat",
+        "source": "C:\\Users\\shekh\\.gradle\\daemon\\8.5\\com.whatsappclone.app-main-41:\\drawable\\profile_circle_background.xml"
+    }
+]
